@@ -72,22 +72,22 @@
         </nav>
         <span class="section-label reveal">Engineering</span>
         <h1 class="reveal reveal-delay-1">Independent Work</h1>
-        <p class="reveal reveal-delay-2 ph-text">Placeholder subtitle &mdash; one line describing this page.</p>
+        <p class="reveal reveal-delay-2 ph-text">My research with Bass Connections.</p>
       </div>
     </header>
 
-    <!-- MEMBRANESAT EARTH CUP (NEW — placeholder) -->
+    <!-- MEMBRANESAT EARTH CUP -->
     <section
       style="padding: var(--s-section) 0"
     >
       <div class="container-main">
         <div style="text-align: center; margin-bottom: 3rem" class="reveal">
-          <span class="section-label">Section Label</span>
+          <span class="section-label">Bass Connections</span>
           <h2>MembraneSat Earth Cup</h2>
           <hr class="divider divider--center" />
         </div>
 
-        <!-- ONLY: MembraneSat Earth Cup — image LEFT (PLACEHOLDER) -->
+        <!-- TOP: Earth Cup (context) — image LEFT -->
         <div
           class="reveal"
           style="
@@ -95,31 +95,435 @@
             grid-template-columns: 1fr 1fr;
             gap: clamp(2rem, 4vw, 4rem);
             align-items: center;
+            padding-bottom: var(--s-section);
+            border-bottom: 1px solid var(--c-border);
           "
         >
-          <div style="
+          <div class="mini-carousel" data-carousel>
+            <div
+              style="
                 position: relative;
                 border-radius: var(--radius-lg);
                 overflow: hidden;
-                aspect-ratio: 4/3;
+                aspect-ratio: 16/9;
                 border: 1px solid var(--c-border);
                 background: var(--c-surface);
-              ">
-              <div class="ph-slot" role="img" aria-label="Placeholder image">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-                <span>Image</span><small>Placeholder</small>
+              "
+            >
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/EC_Mission-mobile.webp" />
+                <img
+                  src="images/EC_Mission.webp"
+                  class="mini-slide active"
+                  alt="Schematic of the Earth Cup mission: launch, deployment, de-tumbling, downlink and orbital decay in very low Earth orbit"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/EC_Summer_Sail-mobile.webp" />
+                <img
+                  src="images/EC_Summer_Sail.webp"
+                  class="mini-slide"
+                  alt="Render of the summer hexagonal sail prototype with its membrane and electronics"
+                  loading="lazy"
+              /></picture>
+              <div
+                style="
+                  position: absolute;
+                  bottom: 1rem;
+                  right: 1rem;
+                  display: flex;
+                  gap: 0.4rem;
+                  z-index: 5;
+                "
+              >
+                <button class="carousel-btn" data-prev aria-label="Previous">
+                  &#8249;
+                </button>
+                <button class="carousel-btn" data-next aria-label="Next">
+                  &#8250;
+                </button>
               </div>
+            </div>
           </div>
           <div>
-            <span class="section-label">Section Label</span>
-            <h3 style="margin-bottom: 1rem">Section Title</h3>
+            <span class="section-label">Context (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">The Earth Cup Race</h3>
             <hr class="divider" />
-            <p class="ph-text">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            <p style="color: var(--c-text-dim)">
+              Earth Cup is a solar sail race. Its first phase, Race-1, hosts up to 50 international teams, each building on a standardized MembraneSat platform: a flat, hexagonal sailcraft one meter across and 12 mm thick, with a mass of no more than 0.25 kg. All fifty are stacked on a single carrier, launched together, and dispensed in sequence into low Earth orbit, where each team works to establish downlink, control its attitude, and demonstrate the effect of solar radiation pressure.
             </p>
-            <p class="ph-text">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            <p style="color: var(--c-text-dim)">
+              I work on the structures side of the Duke Solar Sail Team, a Bass Connections project. In the stack, each sail&rsquo;s hexagonal frame is the main load path, and its six nodes, one at each vertex, are where it meets the carrier&rsquo;s screws. This semester our structures work covered the frame&rsquo;s modal analysis and the engineering of those nodes.
             </p>
+          </div>
+        </div>
+
+        <!-- MIDDLE: Frame modal FEA — image RIGHT -->
+        <div
+          class="reveal"
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            align-items: center;
+            padding: var(--s-section) 0;
+            border-bottom: 1px solid var(--c-border);
+          "
+        >
+          <div style="order: 2">
+            <div class="mini-carousel" data-carousel>
+              <div
+                style="
+                  position: relative;
+                  border-radius: var(--radius-lg);
+                  overflow: hidden;
+                  aspect-ratio: 3/2;
+                  border: 1px solid var(--c-border);
+                  background: var(--c-surface);
+                "
+              >
+                <picture
+                  ><source
+                    type="image/webp"
+                    media="(max-width: 768px)"
+                    srcset="images/Frame_Modal_SW-mobile.webp" />
+                  <img
+                    src="images/Frame_Modal_SW.webp"
+                    class="mini-slide active"
+                    alt="SolidWorks frequency study of the sail frame: first mode shape with one node free and the other five fixed"
+                    loading="lazy"
+                /></picture>
+                <picture
+                  ><source
+                    type="image/webp"
+                    media="(max-width: 768px)"
+                    srcset="images/Frame_Modal_ANSYS-mobile.webp" />
+                  <img
+                    src="images/Frame_Modal_ANSYS.webp"
+                    class="mini-slide"
+                    alt="ANSYS modal analysis of the sail frame showing the first mode shape and the table of natural frequencies"
+                    loading="lazy"
+                /></picture>
+                <div
+                  style="
+                    position: absolute;
+                    bottom: 1rem;
+                    right: 1rem;
+                    display: flex;
+                    gap: 0.4rem;
+                    z-index: 5;
+                  "
+                >
+                  <button class="carousel-btn" data-prev aria-label="Previous">
+                    &#8249;
+                  </button>
+                  <button class="carousel-btn" data-next aria-label="Next">
+                    &#8250;
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="order: 1">
+            <span class="section-label">Analysis (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">Frame Modal Analysis</h3>
+            <hr class="divider" />
+            <p style="color: var(--c-text-dim)">
+              The MembraneSat standard requires the first natural frequency of a frame with one node free and all the others clamped to be at least 30 Hz, so that the stack stays clear of the launch vehicle&rsquo;s vibration environment. We performed a modal finite element analysis of the sail frame in that configuration in SolidWorks and ANSYS, under Very Low Earth Orbit atmospheric conditions.
+            </p>
+            <p style="color: var(--c-text-dim)">
+              The first mode came in at about 20 Hz in air and about 30 Hz in vacuum, against the standard&rsquo;s 30 Hz minimum. Those results framed the node work that followed: the node is the stiffest part of the frame and the point where every load enters it.
+            </p>
+          </div>
+        </div>
+
+        <!-- BOTTOM: Compliant thread-skipper — image LEFT -->
+        <div
+          class="reveal"
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            align-items: center;
+            padding-top: var(--s-section);
+          "
+        >
+          <div class="mini-carousel" data-carousel>
+            <div
+              style="
+                position: relative;
+                border-radius: var(--radius-lg);
+                overflow: hidden;
+                aspect-ratio: 3/2;
+                border: 1px solid var(--c-border);
+                background: var(--c-surface);
+              "
+            >
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Node_Final-mobile.webp" />
+                <img
+                  src="images/Node_Final.webp"
+                  class="mini-slide active"
+                  alt="CAD model of the finished carbon fiber node, with the screw bore and its compliant flanges"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Node_Final_Top-mobile.webp" />
+                <img
+                  src="images/Node_Final_Top.webp"
+                  class="mini-slide"
+                  alt="Top view of the node bore showing the flanges that engage the screw thread"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Node_Flange-mobile.webp" />
+                <img
+                  src="images/Node_Flange.webp"
+                  class="mini-slide"
+                  alt="CAD model of a single compliant flange"
+                  loading="lazy"
+              /></picture>
+              <div
+                style="
+                  position: absolute;
+                  bottom: 1rem;
+                  right: 1rem;
+                  display: flex;
+                  gap: 0.4rem;
+                  z-index: 5;
+                "
+              >
+                <button class="carousel-btn" data-prev aria-label="Previous">
+                  &#8249;
+                </button>
+                <button class="carousel-btn" data-next aria-label="Next">
+                  &#8250;
+                </button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span class="section-label">Design (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">The Compliant Thread-Skipper</h3>
+            <hr class="divider" />
+            <p style="color: var(--c-text-dim)">
+              As the carrier dispenses the stack, each node has to travel along its screw. The standard requires it to engage the M6&times;1 thread, hold the screw centered in its bore, and skip threads when pushed along the screw with an axial force between 0.5 and 7.4 N, repeatably over 50 cycles. The standard&rsquo;s reference design does this with three spring plungers spaced 120&deg; apart, pressing hardened steel balls into the thread.
+            </p>
+            <p style="color: var(--c-text-dim)">
+              I replaced the spring plungers with a compliant mechanism: flanges that flex to ride over the thread, so the node needs no springs or separate moving parts. After plunger and clip concepts, I shifted to a flange-based design in mid-October, then refined the CAD with epoxy ports, bond lines, and internal supports. The finished carbon fiber node was tested for thread-skipping force, the flanges worked successfully, and the design was finalized on November 16.
+            </p>
+          </div>
+        </div>
+
+        <!-- DESIGN EVOLUTION GALLERY -->
+        <div class="reveal" style="text-align: center; margin: var(--s-section) 0 2rem">
+          <h3 style="margin-bottom: 0.75rem">Design Evolution</h3>
+          <p style="color: var(--c-text-dim); max-width: 600px; margin: 0 auto">
+            Eleven iterations of the flange over the semester, from the first concepts to the final compliant design.
+          </p>
+        </div>
+        <div class="project-grid">
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeOne_A-mobile.webp" />
+              <img
+                src="images/Iter_FlangeOne_A.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeOne_A"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">01 &middot; FlangeOne_A</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeOne_B-mobile.webp" />
+              <img
+                src="images/Iter_FlangeOne_B.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeOne_B"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">02 &middot; FlangeOne_B</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeOne_G-mobile.webp" />
+              <img
+                src="images/Iter_FlangeOne_G.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeOne_G"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">03 &middot; FlangeOne_G</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeTwo_A-mobile.webp" />
+              <img
+                src="images/Iter_FlangeTwo_A.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeTwo_A"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">04 &middot; FlangeTwo_A</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeTwo_B-mobile.webp" />
+              <img
+                src="images/Iter_FlangeTwo_B.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeTwo_B"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">05 &middot; FlangeTwo_B</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeC1-mobile.webp" />
+              <img
+                src="images/Iter_FlangeC1.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeC1"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">06 &middot; FlangeC1</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeC2-mobile.webp" />
+              <img
+                src="images/Iter_FlangeC2.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeC2"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">07 &middot; FlangeC2</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeC4-mobile.webp" />
+              <img
+                src="images/Iter_FlangeC4.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeC4"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">08 &middot; FlangeC4</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_FlangeC5-mobile.webp" />
+              <img
+                src="images/Iter_FlangeC5.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration FlangeC5"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">09 &middot; FlangeC5</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_WideFlangeC2-mobile.webp" />
+              <img
+                src="images/Iter_WideFlangeC2.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration WideFlangeC2"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">10 &middot; WideFlangeC2</h4>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Iter_WideFlangeC3-mobile.webp" />
+              <img
+                src="images/Iter_WideFlangeC3.webp"
+                class="project-card-img"
+                alt="CAD model of flange iteration WideFlangeC3"
+                loading="lazy"
+              style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="padding: 1rem 1.25rem">
+              <h4 style="margin: 0; font-size: 0.95rem">11 &middot; WideFlangeC3</h4>
+            </div>
           </div>
         </div>
       </div>

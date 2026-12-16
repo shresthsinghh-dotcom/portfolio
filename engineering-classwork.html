@@ -76,11 +76,120 @@
       </div>
     </header>
 
+    <!-- EGR 201 LAB REPORTS (SOPHOMORE YEAR) -->
+    <section class="projects-section">
+      <div class="container-main">
+        <div style="text-align: center; margin-bottom: 3rem" class="reveal">
+          <span class="section-label">Lab Reports (Sophomore Year)</span>
+          <h2>Mechanics of Solids</h2>
+          <p
+            style="
+              color: var(--c-text-dim);
+              max-width: 640px;
+              margin: 1rem auto 0;
+            "
+          >
+            EGR 201 &mdash; three laboratory tests of 6061 aluminum, analyzed in MATLAB and Python.
+          </p>
+          <hr class="divider divider--center" />
+        </div>
+
+        <div class="project-grid" style="grid-template-columns: repeat(3, 1fr)">
+          <div class="project-card reveal" style="display: flex; flex-direction: column">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Lab1_Elastic_Region-mobile.webp" />
+              <img
+                src="images/Lab1_Elastic_Region.webp"
+                class="project-card-img"
+                alt="Elastic region of the 6061-T6 tension test, showing the least-squares modulus fit and the 0.2% offset yield construction"
+                loading="lazy"
+                style="object-fit: contain; background: #000"
+            /></picture>
+            <div class="project-card-body" style="display: flex; flex-direction: column; flex: 1">
+              <h4>Lab 1 &mdash; Tension Test</h4>
+              <p style="margin-bottom: 1.25rem">
+                A uniaxial tension test of 6061-T6 aluminum produced a modulus of 71.1 GPa, a 0.2% offset yield stress of 279.5 MPa, and an ultimate tensile stress of 302.0 MPa, all within 3.19% of published values. 
+              </p>
+              <a
+                href="projects/Lab_1_Tension_Test_Report.pdf"
+                class="btn-outline-custom"
+                target="_blank"
+                rel="noopener"
+                style="margin-top: auto; align-self: flex-start"
+                >Read the report</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card reveal" style="display: flex; flex-direction: column">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Lab2_Tangent_Modulus-mobile.webp" />
+              <img
+                src="images/Lab2_Tangent_Modulus.webp"
+                class="project-card-img"
+                alt="Local tangent modulus of the torsion specimen against shear strain, rising as the grips seat and peaking at 24.7 GPa"
+                loading="lazy"
+                style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="display: flex; flex-direction: column; flex: 1">
+              <h4>Lab 2 &mdash; Torsion Test</h4>
+              <p style="margin-bottom: 1.25rem">
+                A fit to the initial portion of the curve, as the manual directs, returned a shear modulus of 13.5 GPa, which implies a Poisson&rsquo;s ratio of 1.64 when combined with the Young&rsquo;s modulus from Lab 1, an impossible result. I traced it to compliance in the lathe dog and gear bracket interfaces, which adds about 5&deg; to the measured twist; correcting for it recovers 24.7 GPa, within 5.04% of the published value.
+              </p>
+              <a
+                href="projects/Lab_2_Torsion_Test_Report.pdf"
+                class="btn-outline-custom"
+                target="_blank"
+                rel="noopener"
+                style="margin-top: auto; align-self: flex-start"
+                >Read the report</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card reveal" style="display: flex; flex-direction: column">
+            <picture
+              ><source
+                type="image/webp"
+                media="(max-width: 768px)"
+                srcset="images/Lab3_Buckling_Curve-mobile.webp" />
+              <img
+                src="images/Lab3_Buckling_Curve.webp"
+                class="project-card-img"
+                alt="Compressive failure load against slenderness ratio for four aluminum columns, with the squash load and Euler buckling curves"
+                loading="lazy"
+                style="object-fit: contain; background: #fff"
+            /></picture>
+            <div class="project-card-body" style="display: flex; flex-direction: column; flex: 1">
+              <h4>Lab 3 &mdash; Buckling of Columns</h4>
+              <p style="margin-bottom: 1.25rem">
+                Four pin-ended aluminum 6061 columns were loaded to failure and compared against Euler buckling and squash-load predictions. The 4 inch specimen matched theory to 1.0%, and the predicted failure mode agreed with the observed one for all four. The short columns fell 20&ndash;24% below theory, as real columns near the transition slenderness do, while the 6 inch result could be accounted for by a thickness error of six thousandths of an inch.
+              </p>
+              <a
+                href="projects/Lab_3_Buckling_Report.pdf"
+                class="btn-outline-custom"
+                target="_blank"
+                rel="noopener"
+                style="margin-top: auto; align-self: flex-start"
+                >Read the report</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- WATERFORMS -->
     <section style="padding: var(--s-section) 0">
       <div class="container-main">
         <div style="text-align: center; margin-bottom: 3rem" class="reveal">
-          <span class="section-label">Project</span>
+          <span class="section-label">Project (Freshman Spring)</span>
           <h2>WaterForms</h2>
           <hr class="divider divider--center" />
         </div>
@@ -94,7 +203,7 @@
           "
         >
           <div>
-            <span class="section-label">WaterForms</span>
+            <span class="section-label">WaterForms </span>
             <h3 style="margin-bottom: 1rem">Final Project for EGR 121</h3>
             <hr class="divider" />
             <p style="color: var(--c-text-dim)">
@@ -142,7 +251,7 @@
     <section class="projects-section">
       <div class="container-main">
         <div style="text-align: center; margin-bottom: 3rem" class="reveal">
-          <span class="section-label">Project</span>
+          <span class="section-label">Project (Freshman Fall)</span>
           <h2>Adaptive Ball Launcher</h2>
           <p
             style="
@@ -242,7 +351,7 @@
                 loading="lazy"
             /></picture>
             <div class="project-card-body">
-              <h4>Final Prototype</h4>
+              <h4>Final Prototype </h4>
               <p>
                 The final prototype integrates a modular frame with low-force
                 activation and an Arduino-controlled linear drive. The system
@@ -293,7 +402,7 @@
             /></picture>
           </div>
           <div>
-            <span class="section-label">CAD Design</span>
+            <span class="section-label">CAD Design (Freshman Fall)</span>
             <h2 style="margin-bottom: 1rem">Custom Plug Assembly</h2>
             <hr class="divider" />
             <p style="color: var(--c-text-dim)">
@@ -320,7 +429,7 @@
     <section class="embed-section">
       <div class="container-main">
         <div style="text-align: center; margin-bottom: 2.5rem" class="reveal">
-          <span class="section-label">Documentation</span>
+          <span class="section-label">Documentation (Freshman Year)</span>
           <h2>Technical Poster</h2>
           <p
             style="

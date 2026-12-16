@@ -1,0 +1,158 @@
+/* ==============================================================
+   ENGINEERING SECTION — shared by engineering.html (hub) and the
+   four sub-pages. Loaded after css/styles.css.
+   ============================================================== */
+
+/* --- BREADCRUMB (sub-page headers) ------------------------------ */
+.eng-crumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--f-display);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--c-text-dim);
+  margin-bottom: 1.25rem;
+}
+.eng-crumb a { color: var(--c-text-dim); transition: color .2s; }
+.eng-crumb a:hover { color: var(--c-accent); }
+.eng-crumb .sep { opacity: 0.45; }
+.eng-crumb .current { color: var(--c-heading); }
+
+/* --- PLACEHOLDER IMAGE SLOT ------------------------------------- *
+ * Sits inside the existing rounded frame (the div that sets the
+ * aspect-ratio). Swap the .ph-slot for a <picture>/<img> when the
+ * real image is ready. In a carousel, the slot also carries
+ * .mini-slide so the existing carousel JS rotates it.            */
+.ph-slot {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0 14px,
+      rgba(127,127,127,0.05) 14px 28px
+    ),
+    var(--c-surface);
+  color: var(--c-text-dim);
+  font-family: var(--f-display);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+.ph-slot::before {
+  content: '';
+  position: absolute;
+  inset: 0.85rem;
+  border: 1.5px dashed var(--c-border);
+  border-radius: calc(var(--radius-lg) - 6px);
+  pointer-events: none;
+}
+.ph-slot svg { width: 34px; height: 34px; opacity: 0.55; }
+.ph-slot small { font-size: 0.7rem; opacity: 0.6; letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* Placeholder copy stays legible but reads as unfinished. */
+.ph-text { color: var(--c-text-dim); opacity: 0.75; }
+
+/* --- HUB CARDS (engineering.html) -------------------------------- */
+.eng-hub { padding: var(--s-section) 0; }
+.eng-hub-head { text-align: center; margin-bottom: 3rem; }
+.eng-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+a.eng-card {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+}
+a.eng-card:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 4px; }
+.eng-card-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid var(--c-border);
+}
+.eng-card .project-card-body { display: flex; flex-direction: column; flex: 1; }
+.eng-card-num {
+  font-family: var(--f-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+  margin-bottom: 0.5rem;
+}
+.eng-card-go {
+  margin-top: auto;
+  padding-top: 1rem;
+  font-family: var(--f-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--c-accent);
+  transition: letter-spacing .25s;
+}
+a.eng-card:hover .eng-card-go { letter-spacing: 0.04em; }
+@media (max-width: 700px) {
+  .eng-grid { grid-template-columns: 1fr; }
+}
+
+/* --- SUB-PAGE PAGER (bottom of each sub-page) ------------------- */
+.eng-pager {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem 0 var(--s-section);
+  border-top: 1px solid var(--c-border);
+}
+.eng-pager a {
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--c-text-dim);
+  transition: color .2s;
+}
+.eng-pager a:hover { color: var(--c-accent); }
+.eng-pager .pg-prev { justify-self: start; }
+.eng-pager .pg-all  { justify-self: center; font-size: 0.8rem; opacity: 0.8; }
+.eng-pager .pg-next { justify-self: end; text-align: right; }
+.eng-pager small {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin-bottom: 0.2rem;
+}
+
+/* --- MOBILE ------------------------------------------------------ */
+@media (max-width: 768px) {
+  /* styles.css lifts rows' image column above the text with
+     `> *:has(img)`. Placeholder columns have no <img> yet, so give
+     them the same treatment. */
+  [style*="grid-template-columns: 1fr 1fr"] > *:has(.ph-slot) {
+    order: -1 !important;
+  }
+  .eng-pager { grid-template-columns: 1fr 1fr; }
+  .eng-pager .pg-all { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Real cover images on the hub cards */
+.eng-card-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

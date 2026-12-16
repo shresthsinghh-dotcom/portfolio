@@ -75,7 +75,7 @@
       </div>
     </header>
 
-    <!-- NOSE CONE GROUP -->
+    <!-- NOSE CONE — SOPHOMORE YEAR -->
     <section
       style="
         padding: var(--s-section) 0;
@@ -91,7 +91,372 @@
           <hr class="divider divider--center" />
         </div>
 
-        <!-- TOP: Nose Cone (new section) — image RIGHT (PLACEHOLDER) -->
+        <!-- TOP: Nose Cone Design — image RIGHT -->
+        <div
+          class="reveal"
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            align-items: center;
+            padding-bottom: var(--s-section);
+            border-bottom: 1px solid var(--c-border);
+          "
+        >
+          <div style="order: 2">
+            <div
+              style="
+                position: relative;
+                border-radius: var(--radius-lg);
+                overflow: hidden;
+                aspect-ratio: 16/9;
+                border: 1px solid var(--c-border);
+                background: var(--c-surface);
+              "
+            >
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/NC_Cross_Section-mobile.webp" />
+                <img
+                  src="images/NC_Cross_Section.webp"
+                  class="mini-slide active"
+                  alt="Cross-section CAD render of the nose cone and tip installed on the rocket"
+                  loading="lazy"
+              /></picture>
+            </div>
+          </div>
+          <div style="order: 1">
+            <span class="section-label">Design (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">Tangent Ogive Nose Cone</h3>
+            <hr class="divider" />
+            <p style="color: var(--c-text-dim)">
+              This year&rsquo;s carbon fiber nose cone is a tangent ogive with a length-to-diameter ratio of about 4.5, a shape dictated by our aerodynamic simulations. A 3-inch shoulder at the aft end will be adhesively bonded to the forward joint, and the same shoulder carries the mounting holes for the deployer&rsquo;s forward screws.
+            </p>
+            <p style="color: var(--c-text-dim)">
+              The cone is capped with a 6061-T6 aluminum tip, which is itself bolted to a mounting plate with a &frac14;&Prime;-20 bolt. 
+            </p>
+          </div>
+        </div>
+
+        <!-- MIDDLE: Nose Cone FEA — image LEFT -->
+        <div
+          class="reveal"
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            align-items: center;
+            padding: var(--s-section) 0;
+            border-bottom: 1px solid var(--c-border);
+          "
+        >
+          <div class="mini-carousel" data-carousel>
+            <div
+              style="
+                position: relative;
+                border-radius: var(--radius-lg);
+                overflow: hidden;
+                aspect-ratio: 2/1;
+                border: 1px solid var(--c-border);
+                background: var(--c-surface);
+              "
+            >
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/NC_Handling_FOS-mobile.webp" />
+                <img
+                  src="images/NC_Handling_FOS.webp"
+                  class="mini-slide active"
+                  alt="SolidWorks factor-of-safety plot of the nose cone under the handling load case"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/NC_Flight_Stress-mobile.webp" />
+                <img
+                  src="images/NC_Flight_Stress.webp"
+                  class="mini-slide"
+                  alt="SolidWorks von Mises stress plot of the nose cone under flight stagnation pressure"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/NC_Flight_Displacement-mobile.webp" />
+                <img
+                  src="images/NC_Flight_Displacement.webp"
+                  class="mini-slide"
+                  alt="SolidWorks displacement plot of the nose cone under flight loading"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/NC_Flight_Strain-mobile.webp" />
+                <img
+                  src="images/NC_Flight_Strain.webp"
+                  class="mini-slide"
+                  alt="SolidWorks strain plot of the nose cone under flight loading"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/NC_Flight_FOS-mobile.webp" />
+                <img
+                  src="images/NC_Flight_FOS.webp"
+                  class="mini-slide"
+                  alt="SolidWorks factor-of-safety plot of the nose cone under flight loading"
+                  loading="lazy"
+              /></picture>
+              <div
+                style="
+                  position: absolute;
+                  bottom: 1rem;
+                  right: 1rem;
+                  display: flex;
+                  gap: 0.4rem;
+                  z-index: 5;
+                "
+              >
+                <button class="carousel-btn" data-prev aria-label="Previous">
+                  &#8249;
+                </button>
+                <button class="carousel-btn" data-next aria-label="Next">
+                  &#8250;
+                </button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span class="section-label">Analysis (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">Nose Cone FEA</h3>
+            <hr class="divider" />
+            <p style="color: var(--c-text-dim)">
+              I ran finite element analyses of the nose cone in SolidWorks under two load cases, each against a design factor of safety of 2. The handling case simulates a handling accident in which the rocket stands on its head: the inner surface of the shoulder is fixed as if supported by the forward joint, and the rocket&rsquo;s total loaded weight, estimated at 157.37 lbf, is applied to the top lip. The flight case includes the forward joint to model its internal support and applies the maximum expected stagnation pressure of 282.7 kPa, calculated for Mach 1.616 at 11,544 ft, over the surface of the cone.
+            </p>
+            <p style="color: var(--c-text-dim)">
+              Using material properties from Fiberglast&rsquo;s datasheet for System 2000 laminating epoxy reinforced with carbon fiber, the cone has a factor of safety of 99 for handling and 11 against the maximum expected flight loading.
+            </p>
+          </div>
+        </div>
+
+        <!-- MIDDLE: Tip FEA — image RIGHT -->
+        <div
+          class="reveal"
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            align-items: center;
+            padding: var(--s-section) 0;
+            border-bottom: 1px solid var(--c-border);
+          "
+        >
+          <div style="order: 2">
+            <div class="mini-carousel" data-carousel>
+              <div
+                style="
+                  position: relative;
+                  border-radius: var(--radius-lg);
+                  overflow: hidden;
+                  aspect-ratio: 2/1;
+                  border: 1px solid var(--c-border);
+                  background: var(--c-surface);
+                "
+              >
+                <picture
+                  ><source
+                    type="image/webp"
+                    media="(max-width: 768px)"
+                    srcset="images/Tip_Handling_FOS-mobile.webp" />
+                  <img
+                    src="images/Tip_Handling_FOS.webp"
+                    class="mini-slide active"
+                    alt="SolidWorks factor-of-safety plot of the 6061-T6 nose cone tip under the handling load case"
+                    loading="lazy"
+                /></picture>
+                <picture
+                  ><source
+                    type="image/webp"
+                    media="(max-width: 768px)"
+                    srcset="images/Tip_Flight_Stress-mobile.webp" />
+                  <img
+                    src="images/Tip_Flight_Stress.webp"
+                    class="mini-slide"
+                    alt="SolidWorks von Mises stress plot of the nose cone tip under flight stagnation pressure"
+                    loading="lazy"
+                /></picture>
+                <div
+                  style="
+                    position: absolute;
+                    bottom: 1rem;
+                    right: 1rem;
+                    display: flex;
+                    gap: 0.4rem;
+                    z-index: 5;
+                  "
+                >
+                  <button class="carousel-btn" data-prev aria-label="Previous">
+                    &#8249;
+                  </button>
+                  <button class="carousel-btn" data-next aria-label="Next">
+                    &#8250;
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="order: 1">
+            <span class="section-label">Analysis (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">Tip FEA </h3>
+            <hr class="divider" />
+            <p style="color: var(--c-text-dim)">
+              I analyzed the 6061-T6 aluminum tip under the same two load cases, again against a design factor of safety of 2. For handling, the aft of the tip is fixed as if supported by the forward joint, and the rocket&rsquo;s total loaded weight is applied to the fore of the tip; I had to model a small flat plane at the point to apply the load to. For flight, the stagnation pressure from the nose cone analysis is applied to the outer surface, with the aft fixed to represent the support from the tip mount.
+            </p>
+            <p style="color: var(--c-text-dim)">
+              The tip has a factor of safety above 40 in flight, though that result is imprecise due to FEA configuration complications. In handling it has a factor of safety of just 0.23, so we must take reasonable precautions against dropping the tip or otherwise marring it.
+            </p>
+          </div>
+        </div>
+
+        <!-- BOTTOM: Test Layups — image LEFT -->
+        <div
+          class="reveal"
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(2rem, 4vw, 4rem);
+            align-items: center;
+            padding-top: var(--s-section);
+          "
+        >
+          <div class="mini-carousel" data-carousel>
+            <div
+              style="
+                position: relative;
+                border-radius: var(--radius-lg);
+                overflow: hidden;
+                aspect-ratio: 3/4;
+                border: 1px solid var(--c-border);
+                background: var(--c-surface);
+              "
+            >
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Vacuum-mobile.webp" />
+                <img
+                  src="images/Vacuum.webp"
+                  class="mini-slide active"
+                  alt="Vacuum bag and breather over the test layup"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Vacuum1-mobile.webp" />
+                <img
+                  src="images/Vacuum1.webp"
+                  class="mini-slide"
+                  alt="Test layup vacuum bagged on the shop table"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Prelim-mobile.webp" />
+                <img
+                  src="images/Prelim.webp"
+                  class="mini-slide"
+                  alt="Test layup half-shell after demolding"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Prelim1-mobile.webp" />
+                <img
+                  src="images/Prelim1.webp"
+                  class="mini-slide"
+                  alt="Inside face of a demolded test layup half-shell"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Bound2-mobile.webp" />
+                <img
+                  src="images/Bound2.webp"
+                  class="mini-slide"
+                  alt="Two test layup halves joined into one piece"
+                  loading="lazy"
+              /></picture>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/Bound-mobile.webp" />
+                <img
+                  src="images/Bound.webp"
+                  class="mini-slide"
+                  alt="Looking down the joined test layup, bolted at its flanges"
+                  loading="lazy"
+              /></picture>
+              <div
+                style="
+                  position: absolute;
+                  bottom: 1rem;
+                  right: 1rem;
+                  display: flex;
+                  gap: 0.4rem;
+                  z-index: 5;
+                "
+              >
+                <button class="carousel-btn" data-prev aria-label="Previous">
+                  &#8249;
+                </button>
+                <button class="carousel-btn" data-next aria-label="Next">
+                  &#8250;
+                </button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <span class="section-label">Manufacturing (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">Test Layups </h3>
+            <hr class="divider" />
+            <p style="color: var(--c-text-dim)">
+              These are photos of the test layups I made to validate the nose cone layup process. At half scale, they allowed me to verify that the vacuum bagging and demolding procedures would work as expected before committing to a full-scale layup. The test layups were made with the same materials and curing process as the final nose cone.
+            </p>
+            <p style="color: var(--c-text-dim)">
+              The photos follow the test from vacuum bagging, through demolding each half, to the two halves bolted together into one piece. The final nose cone has not been laid up yet; that comes once the process is proven.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AERO — filament winder, then freshman-year work -->
+    <section
+      style="padding: var(--s-section) 0"
+    >
+      <div class="container-main">
+        <!-- TOP: Filament Winder — image RIGHT -->
         <div
           class="reveal"
           style="
@@ -108,25 +473,29 @@
                   position: relative;
                   border-radius: var(--radius-lg);
                   overflow: hidden;
-                  aspect-ratio: 3/4;
+                  aspect-ratio: 4/3;
                   border: 1px solid var(--c-border);
                   background: var(--c-surface);
                 ">
-                <div class="ph-slot" role="img" aria-label="Placeholder image">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-                  <span>Image</span><small>Placeholder</small>
-                </div>
+              <picture
+                ><source
+                  type="image/webp"
+                  media="(max-width: 768px)"
+                  srcset="images/HeatGunHolder-mobile.webp" />
+                <img
+                  src="images/HeatGunHolder.webp"
+                  class="mini-slide active"
+                  alt="CAD model of the heat gun holder for the team filament winder"
+                  loading="lazy"
+              /></picture>
             </div>
           </div>
           <div style="order: 1">
-            <span class="section-label">Nose Cone</span>
-            <h3 style="margin-bottom: 1rem">Section Title</h3>
+            <span class="section-label">Tooling (Sophomore Year)</span>
+            <h3 style="margin-bottom: 1rem">Modifying the Team Filament Winder</h3>
             <hr class="divider" />
-            <p class="ph-text">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-            </p>
-            <p class="ph-text">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            <p style="color: var(--c-text-dim)">
+              This year, Duke Aero intends to wind filament into body tubes, as they offer superior strength to a traditional wet layup. My modification to the inhouse filament winder is a heat gun holder, which will position a heat gun to cure the epoxy on the filament wind.
             </p>
           </div>
         </div>
@@ -207,12 +576,12 @@
             </div>
           </div>
           <div>
-            <span class="section-label">Nose Cone</span>
+            <span class="section-label">Nose Cone (Freshman Year)</span>
             <h3 style="margin-bottom: 1rem">Mold Design &amp; Fabrication</h3>
             <hr class="divider" />
             <p style="color: var(--c-text-dim)">
               As one of the rocket's most aerodynamically critical components,
-              the nose cone required precise geometry and a high-quality surface
+              2025's nose cone required precise geometry and a high-quality surface
               finish. I led the design and fabrication effort, starting with a
               Von Kármán profile modeled in CAD to minimize transonic drag. The
               full-scale plug was 3D-printed in sections and assembled into a
@@ -231,8 +600,7 @@
           </div>
         </div>
 
-
-        <!-- BOTTOM: Nose Cone FEA — image RIGHT -->
+        <!-- MIDDLE: Forged Parts — image RIGHT -->
         <div
           class="reveal"
           style="
@@ -240,125 +608,7 @@
             grid-template-columns: 1fr 1fr;
             gap: clamp(2rem, 4vw, 4rem);
             align-items: center;
-            padding-top: var(--s-section);
-          "
-        >
-          <div style="order: 2">
-            <div class="mini-carousel" data-carousel>
-              <div
-                style="
-                  position: relative;
-                  border-radius: var(--radius-lg);
-                  overflow: hidden;
-                  aspect-ratio: 16/9;
-                  border: 1px solid var(--c-border);
-                  background: var(--c-surface);
-                "
-              >
-                <picture
-                  ><source
-                    type="image/webp"
-                    media="(max-width: 768px)"
-                    srcset="images/Rocket_Nose_Cone-mobile.webp" />
-                  <img
-                    src="images/Rocket_Nose_Cone.webp"
-                    class="mini-slide active"
-                    alt="Nose Cone"
-                    loading="lazy"
-                /></picture>
-                <picture
-                  ><source
-                    type="image/webp"
-                    media="(max-width: 768px)"
-                    srcset="images/Equivalent_Stress-mobile.webp" />
-                  <img
-                    src="images/Equivalent_Stress.webp"
-                    class="mini-slide"
-                    alt="Equivalent Stress"
-                    loading="lazy"
-                /></picture>
-                <picture
-                  ><source
-                    type="image/webp"
-                    media="(max-width: 768px)"
-                    srcset="images/Equivalent_Elastic_Strain-mobile.webp" />
-                  <img
-                    src="images/Equivalent_Elastic_Strain.webp"
-                    class="mini-slide"
-                    alt="Equivalent Elastic Strain"
-                    loading="lazy"
-                /></picture>
-                <picture
-                  ><source
-                    type="image/webp"
-                    media="(max-width: 768px)"
-                    srcset="images/Total_Deformation-mobile.webp" />
-                  <img
-                    src="images/Total_Deformation.webp"
-                    class="mini-slide"
-                    alt="Total Deformation"
-                    loading="lazy"
-                /></picture>
-                <div
-                  style="
-                    position: absolute;
-                    bottom: 1rem;
-                    right: 1rem;
-                    display: flex;
-                    gap: 0.4rem;
-                    z-index: 5;
-                  "
-                >
-                  <button class="carousel-btn" data-prev aria-label="Previous">
-                    &#8249;
-                  </button>
-                  <button class="carousel-btn" data-next aria-label="Next">
-                    &#8250;
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div style="order: 1">
-            <span class="section-label">Nose Cone Simulation</span>
-            <h3 style="margin-bottom: 1rem">Finite Element Analysis</h3>
-            <hr class="divider" />
-            <p style="color: var(--c-text-dim)">
-              Before constructing the nose cone, I had to ensure that its shape
-              would actually hold up to the stresses of supersonic flight. Thus,
-              I took the CAD file and uploaded it to ANSYS workbench, assigned
-              its various components the right materials, and conducted a number
-              of important finite element analyses for stress and deformation.
-              The results agreed with the physical constraints to within about
-              2%.
-            </p>
-            <p style="color: var(--c-text-dim)">
-              Note that the first image is the cone itself; the tip is 6061
-              aerospace-grade aluminum with high strength-to-weight ratios. The
-              rest of the cone is woven carbon fiber. The images show the
-              equivalent stress, equivalent elastic strain, and total
-              deformation under the applied load.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- AERO — remaining sections -->
-    <section
-      style="padding: var(--s-section) 0"
-    >
-      <div class="container-main">
-        <!-- TOP: Forged Parts — image RIGHT -->
-        <div
-          class="reveal"
-          style="
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: clamp(2rem, 4vw, 4rem);
-            align-items: center;
-            padding-bottom: var(--s-section);
+            padding: var(--s-section) 0;
             border-bottom: 1px solid var(--c-border);
           "
         >
@@ -417,7 +667,7 @@
             </div>
           </div>
           <div style="order: 1">
-            <span class="section-label">Components</span>
+            <span class="section-label">Components (Freshman Year)</span>
             <h3 style="margin-bottom: 1rem">Forged Structural Parts</h3>
             <hr class="divider" />
             <p style="color: var(--c-text-dim)">
@@ -439,7 +689,7 @@
           </div>
         </div>
 
-        <!-- MIDDLE: Carbon Tube — image LEFT -->
+        <!-- BOTTOM: Carbon Tube — image LEFT -->
         <div
           class="reveal"
           style="
@@ -447,8 +697,7 @@
             grid-template-columns: 1fr 1fr;
             gap: clamp(2rem, 4vw, 4rem);
             align-items: center;
-            padding: var(--s-section) 0;
-            border-bottom: 1px solid var(--c-border);
+            padding-top: var(--s-section);
           "
         >
           <div class="mini-carousel" data-carousel>
@@ -504,7 +753,7 @@
             </div>
           </div>
           <div>
-            <span class="section-label">Airframe</span>
+            <span class="section-label">Airframe (Freshman Year)</span>
             <h3 style="margin-bottom: 1rem">Carbon Fiber Tube Layup</h3>
             <hr class="divider" />
             <p style="color: var(--c-text-dim)">
@@ -521,42 +770,6 @@
               for surface quality and wall thickness uniformity. These tubes
               directly comprise the flight-ready airframe sections used by Duke
               Aero in competition.
-            </p>
-          </div>
-        </div>
-
-        <!-- BOTTOM: Filament Winder (mini section) — image RIGHT (PLACEHOLDER) -->
-        <div
-          class="reveal"
-          style="
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: clamp(2rem, 4vw, 4rem);
-            align-items: center;
-            padding-top: var(--s-section);
-          "
-        >
-          <div style="order: 2">
-            <div style="
-                  position: relative;
-                  border-radius: var(--radius-lg);
-                  overflow: hidden;
-                  aspect-ratio: 16/9;
-                  border: 1px solid var(--c-border);
-                  background: var(--c-surface);
-                ">
-                <div class="ph-slot" role="img" aria-label="Placeholder image">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-                  <span>Image</span><small>Placeholder</small>
-                </div>
-            </div>
-          </div>
-          <div style="order: 1">
-            <span class="section-label">Section Label</span>
-            <h3 style="margin-bottom: 1rem">Modifying the Team Filament Winder</h3>
-            <hr class="divider" />
-            <p class="ph-text">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
             </p>
           </div>
         </div>

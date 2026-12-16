@@ -382,10 +382,7 @@
               As a vehicle dynamics engineer, my work centers on the front
               corner: the upright and wheel-hub assembly that ties the tire to
               the chassis through a double-wishbone linkage. Every as the tire
-              generates cornering, braking, or bump loads, they pass through
-              this package before it reaches the frame, which makes it one of
-              those crucial areas on the car where a modeling error shows up as
-              a broken part.
+              generates cornering, braking, or bump loads.
             </p>
             <p style="color: var(--c-text-dim)">
               My contributions covered the analysis that sizes the upright, the
@@ -443,23 +440,20 @@
             <h3 style="margin-bottom: 1rem">Load Cases &amp; FEA Automation</h3>
             <hr class="divider" />
             <p style="color: var(--c-text-dim)">
-              The uprights needed new finite element analysis against this
+              The uprights needed new FEA against this
               season's numbers. I took the previous year's g-g envelope (the
               convex hull of lateral and longitudinal accelerations the car
-              actually sees) and scaled it by a factor of 1.15, as the car was
-              expected to be more aggressive this season, and ran all 28
+              actually sees) and scaled it by a factor of 1.15. This was done because the car was
+              expected to be more aggressive this season. I then ran all 28
               resulting load cases through the team's suspension-force model to
-              extract the per-corner member forces: upper and lower fore-aft,
-              push/pull, and tie/toe. Those forces are what the SolidWorks
-              upright analysis is built on.
+              extract the per-corner member forces.
             </p>
             <p style="color: var(--c-text-dim)">
               Running 28 cases by hand is slow and easy to get wrong, so I wrote
               a Python script that drives Excel directly, steps through every
               load case, waits for each recalculation to settle, and writes the
               results out to a single clean workbook. I validated both the
-              script and its numbers against the previous year's load cases
-              before trusting any of it downstream.
+              script and its numbers against the previous year's load cases.
             </p>
             <a
               href="projects/create_fea_workbook_excel_com_v3.py"
@@ -523,10 +517,9 @@
               camber, which is how our setup behaves.
             </p>
             <p style="color: var(--c-text-dim)">
-              The shim mass is negligible either way, so the substantive
+              The substantive 
               trade-offs are serviceability and load path. Our lower clevis
-              accommodates spacer packs and gives excellent tool access, whereas
-              the upper pickup sits in a much denser region of the upright.
+              gives excellent tool access compared to the upper. 
               Teams that shim up top gain a cleaner load path, as the upper ball
               joint carries less load than the lower; they also adjust camber
               with far less disturbance to scrub radius and kingpin inclination.

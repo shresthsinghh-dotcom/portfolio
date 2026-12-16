@@ -105,13 +105,12 @@
         >
           <span class="section-label">Duke Data+ Research</span>
           <h2 style="margin: 0.75rem 0 0.75rem">
-            Critical Materials &mdash; sizing the nation's abandoned mine waste.
+            Critical Materials
           </h2>
           <p style="color: var(--c-text-dim); line-height: 1.8; margin: 0">
             My Data+ research asks whether abandoned mine-waste dumps hold
-            recoverable critical minerals &mdash; a question that turns on two
-            unknowns: how much material is there, and how rich it is. The two
-            projects below tackle each in turn.
+            recoverable critical minerals. This question turns on two
+            unknowns: how much material is present, and how rich it is.
           </p>
         </div>
 
@@ -154,21 +153,16 @@
                   line-height: 1.8;
                 "
               >
-                The value of a dump is, roughly,
+                In terms of what we can extract, the value of a dump is
                 <em
                   >Value = Volume &times; Grade &times; Price &times;
                   Recovery</em
-                >, and volume is the term that is missing at scale, because
-                while the inventory gives footprints, it rarely gives depths. I
-                built a pipeline to supply that one number &mdash; volume
-                &mdash; from remote elevation data alone: reconstructing the
-                buried ground beneath a dump with a thin-plate spline fit to the
-                surrounding terrain, then subtracting it from the exterior
-                surface. Benchmarked against USGS field volumes across 100 sites
-                in four states, the result is more honest and more useful than
-                tuning: a fully characterized method with a stated domain of
-                validity, and a rigorous account of exactly where and why it
-                fails.
+                >, and volume is the term that is missing at scale. While the inventory gives footprints, it rarely gives depths. I
+                built a pipeline to supply that number: volume. 
+                Using remote elevation data alone, I attempted to reconstruct the
+                buried ground beneath a dump, subtracted it from the exterior
+                surface, and benchmarked it against USGS field volumes across 100 sites
+                in four states. 
               </p>
               <div
                 style="
@@ -182,13 +176,6 @@
                   href="projects/mine_waste_volume.html"
                   class="btn-outline-custom"
                   >View Case Study &rarr;</a
-                >
-                <a
-                  href="https://bigdata.duke.edu/people/shresth-singh/"
-                  class="btn-outline-custom"
-                  target="_blank"
-                  rel="noopener"
-                  >Duke Data+ Profile &nearr;</a
                 >
               </div>
             </div>
@@ -268,12 +255,9 @@
                 "
               >
                 As part of my Duke Data+ research work, I analyzed a public
-                geochemistry dataset from the Tungsten Queen Mine, an abandoned
-                tungsten mine and critical-mineral tailings site in North
-                Carolina. This exploratory notebook cleaned
-                below-detection-limit values, summarized elemental
-                concentrations, mapped sample locations, and visualized tungsten
-                patterns across depth, sample type, and correlated elements. The
+                an abandoned
+                tungsten mine in North
+                Carolina. The
                 project served as a compact research-computing exercise in
                 Python, combining data cleaning, statistical comparison,
                 geospatial visualization, and scientific interpretation.
@@ -289,14 +273,7 @@
                 <a
                   href="projects/tungsten_queen_analysis_polished.html"
                   class="btn-outline-custom"
-                  >View Polished Report &rarr;</a
-                >
-                <a
-                  href="projects/tungsten_queen_analysis.html"
-                  class="btn-outline-custom"
-                  target="_blank"
-                  rel="noopener"
-                  >View Full Notebook &rarr;</a
+                  >View Report &rarr;</a
                 >
               </div>
             </div>

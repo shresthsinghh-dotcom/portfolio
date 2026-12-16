@@ -20,7 +20,7 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
-#orphan drafts
+
+### Local drafts (never committed) ###
 drafts.html
-#draft folder
 drafts-assets/

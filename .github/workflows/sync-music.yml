@@ -1,0 +1,51 @@
+# Rebuilds philosophy/music-data.js from the music Google Doc.
+# Runs every day, and on demand: GitHub > Actions > "Sync music page" > Run workflow.
+name: Sync music page
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # daily, ~4-5 AM Eastern
+  workflow_dispatch:
+
+permissions:
+  contents: write   # to commit the updated data file
+  pages: write      # to ask GitHub Pages to rebuild
+
+concurrency:
+  group: sync-music
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the doc and rebuild music-data.js
+        env:
+          MUSIC_DOC_ID: 1USOc3Gw5SIbWDzP_T4z6MswYsoSDguSH8FhyG0dmQIM
+        run: python3 scripts/sync_music.py
+
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          if git diff --quiet -- philosophy/music-data.js; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add philosophy/music-data.js
+            git commit -m "Sync music page from Google Doc"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes made by this workflow don't always trigger a Pages rebuild on their own,
+      # so request one explicitly. Harmless if Pages would have rebuilt anyway.
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"

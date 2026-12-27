@@ -132,6 +132,53 @@
         text-transform: uppercase;
         color: var(--c-text-dim);
       }
+      /* codes, discography + disc badges, card sub-lines, wishlist */
+      .genre-card .code,
+      .genre-card .discog,
+      .genre-card .discs {
+        font-family: var(--f-display, inherit);
+        font-size: 0.66rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        margin-left: 0.35rem;
+        white-space: nowrap;
+        text-decoration: none;
+        cursor: help;
+      }
+      .genre-card .code { color: var(--c-accent); opacity: 0.85; }
+      .genre-card .discs { color: var(--c-text-dim); cursor: default; }
+      .genre-card .discog {
+        color: var(--c-accent);
+        border: 1px solid var(--c-accent);
+        border-radius: 4px;
+        padding: 0 0.25rem;
+      }
+      .genre-card .card-sub {
+        font-size: 0.8rem;
+        font-style: italic;
+        color: var(--c-text-dim);
+        margin: -0.4rem 0 0.75rem;
+      }
+      .genre-card .artist-name {
+        font-family: var(--f-display);
+        font-weight: 600;
+        font-size: 1rem;
+        color: var(--c-heading);
+      }
+      .genre-card li.star { color: var(--c-text); }
+      .genre-card .star-mark { color: var(--c-accent); }
+      .genre-card .card-note {
+        font-size: 0.8rem;
+        font-style: italic;
+        color: var(--c-text-dim);
+        margin: 0.6rem 0 0;
+      }
+      .list-key {
+        text-align: center;
+        color: var(--c-text-dim);
+        font-size: 0.85rem;
+        margin: -1.5rem auto 2rem;
+      }
     </style>
   </head>
   <body>
@@ -235,7 +282,7 @@
             margin-top: 1rem;
           "
         >
-          Counting since February 1st, 2025.
+          Counting since February 1st, 2025. <span id="music-synced"></span>
         </p>
       </div>
     </section>
@@ -249,6 +296,10 @@
           <hr class="divider divider--center" />
         </div>
 
+        <p class="list-key">
+          Unf. = unfamiliar &middot; Aqt. = acquainted &middot; Fam. = familiar &middot; VFam. = very familiar &middot;
+          <span style="color: var(--c-accent)">D</span> = discography downloaded
+        </p>
         <div class="genre-grid" id="heard-grid"></div>
       </div>
     </section>
@@ -263,6 +314,34 @@
         </div>
 
         <div class="genre-grid" id="unheard-grid"></div>
+      </div>
+    </section>
+
+    <!-- CDS I OWN -->
+    <section class="band">
+      <div class="container-main">
+        <div class="section-intro reveal">
+          <span class="section-label book-label">Collection</span>
+          <h2>What I Own</h2>
+          <hr class="divider divider--center" />
+        </div>
+        <p class="list-key" id="owned-count"></p>
+        <div class="genre-grid" id="owned-grid"></div>
+      </div>
+    </section>
+
+    <!-- CDS I WANT -->
+    <section class="section-padding">
+      <div class="container-main">
+        <div class="section-intro reveal">
+          <span class="section-label book-label">Wishlist</span>
+          <h2>What I Plan To Buy</h2>
+          <hr class="divider divider--center" />
+        </div>
+        <p class="list-key">
+          <span style="color: var(--c-accent)">&#9733;</span> = especially wanted
+        </p>
+        <div class="genre-grid" id="wishlist-grid"></div>
       </div>
     </section>
 
@@ -290,7 +369,7 @@
       &uarr;
     </button>
     <script src="../js/main.js?v=5"></script>
-    <script src="music-data.js?v=1"></script>
-    <script src="music-render.js?v=1"></script>
+    <script src="music-data.js?v=2"></script>
+    <script src="music-render.js?v=2"></script>
   </body>
 </html>

@@ -27,7 +27,7 @@ const MUSIC = {
      "heard": false
     },
     {
-     "name": "Lynyrd Skynrd",
+     "name": "Lynyrd Skynyrd",
      "heard": false
     },
     {
@@ -275,7 +275,7 @@ const MUSIC = {
      "heard": false
     },
     {
-     "name": "Gil-Scott Heron",
+     "name": "Gil Scott-Heron",
      "heard": false
     }
    ]
@@ -783,7 +783,7 @@ const MUSIC = {
      "heard": false
     },
     {
-     "name": "Tony Lommi",
+     "name": "Tony Iommi",
      "heard": false
     }
    ]
@@ -798,10 +798,6 @@ const MUSIC = {
     },
     {
      "name": "David Gilmour",
-     "heard": false
-    },
-    {
-     "name": "Chris Poland",
      "heard": false
     },
     {
@@ -987,7 +983,7 @@ const MUSIC = {
     },
     {
      "title": "MTV Unplugged",
-     "code": null
+     "code": "Fam."
     },
     {
      "title": "Nothing Safe",
@@ -1067,7 +1063,7 @@ const MUSIC = {
    "items": [
     {
      "title": "The Color And The Shape",
-     "code": null
+     "code": "Aqt."
     }
    ],
    "notes": []
@@ -1076,7 +1072,7 @@ const MUSIC = {
    "artist": "Frank Ocean",
    "items": [
     {
-     "title": "Channel Orange",
+     "title": "channel ORANGE",
      "code": null
     }
    ],
@@ -1255,7 +1251,7 @@ const MUSIC = {
    "items": [
     {
      "title": "Killing is my Business… and Business Is Good!",
-     "code": null
+     "code": "VFam."
     },
     {
      "title": "Peace Sells… But Who’s Buying?",
@@ -1418,6 +1414,14 @@ const MUSIC = {
     {
      "title": "The Wall",
      "discs": 3
+    },
+    {
+     "title": "Tame Impala",
+     "code": null
+    },
+    {
+     "title": "Currents",
+     "code": "Aqt."
     }
    ],
    "notes": []
@@ -1432,16 +1436,6 @@ const MUSIC = {
     {
      "title": "Die Walküre",
      "discs": 5
-    }
-   ],
-   "notes": []
-  },
-  {
-   "artist": "Tame Impala",
-   "items": [
-    {
-     "title": "Currents",
-     "code": "Aqt."
     }
    ],
    "notes": []
@@ -1636,7 +1630,11 @@ const MUSIC = {
      "star": false
     },
     {
-     "title": "Nothing Was The Same if youre reading this its too late",
+     "title": "Nothing Was The Same",
+     "star": false
+    },
+    {
+     "title": "if youre reading this its too late",
      "star": false
     },
     {
@@ -1841,7 +1839,7 @@ const MUSIC = {
     },
     {
      "title": "Bully Deluxe (DELUXE ONLY)",
-     "star": false
+     "star": true
     },
     {
      "title": "Donda Deluxe (DELUXE ONLY)",
@@ -2031,6 +2029,24 @@ const MUSIC = {
    "notes": []
   },
   {
+   "artist": "Pearl Jam",
+   "items": [
+    {
+     "title": "Vs.",
+     "star": true
+    },
+    {
+     "title": "No Code",
+     "star": false
+    },
+    {
+     "title": "Yield",
+     "star": false
+    }
+   ],
+   "notes": []
+  },
+  {
    "artist": "Pink Floyd",
    "items": [
     {
@@ -2156,11 +2172,11 @@ const MUSIC = {
   }
  ],
  "counts": {
-  "artists": 166,
+  "artists": 165,
   "heard": 55,
-  "owned_albums": 80,
-  "owned_artists": 33,
-  "wishlist_albums": 113
+  "owned_albums": 81,
+  "owned_artists": 32,
+  "wishlist_albums": 117
  },
- "synced": "2026-12-16"
+ "synced": "2026-12-27"
 };
